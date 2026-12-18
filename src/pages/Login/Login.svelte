@@ -9,7 +9,7 @@
 	let errorMessage = $state("");
 
 	async function handleSubmit(event) {
-		// event.preventDefault(); // stops browser from reloading the page on submit
+		event.preventDefault(); // stops browser from reloading the page on submit
 		errorMessage = "";
 
 		try {
