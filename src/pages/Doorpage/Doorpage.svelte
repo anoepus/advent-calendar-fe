@@ -3,7 +3,7 @@
 
 	import { fetchGet } from "../../util/fetch.js";
 
-	const { day } = $props();
+	const { day } = $props(); //deconstruct day variable
 
 	let door = $state(null);
 	let errorMessage = $state("");
