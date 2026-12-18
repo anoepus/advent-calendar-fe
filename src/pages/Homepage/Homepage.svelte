@@ -14,7 +14,7 @@
 			if (result.error) {
 				errorMessage = result.error;
 			} else {
-				doors = result.calendarDays;
+				doors = result.data;
 			}
 		} catch (error) {
 			errorMessage = "Could not reach the server.";
